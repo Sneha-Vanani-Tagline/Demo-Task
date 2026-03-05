@@ -1,0 +1,35 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+#tbl {
+    width: 100%;
+}
+
+/* th, td {
+    padding: 10px 15px;
+} */
+
+td,th {
+    padding: 0.25rem;
+}
+
+th {
+    background-color: rgb(70, 69, 69);
+    color: white;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+tr:hover {background-color: #c8c8c8;}
+
+.inputContainer {
+    margin-bottom: 0.5rem;
+}
+
+/* #error {
+    display: relative;
+    z-index: 100;
+    background-color: red;
+    color: white;
+} */
